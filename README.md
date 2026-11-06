@@ -79,7 +79,7 @@
 - **[PlutoPoint Automatic Software Installer](https://github.com/ProfessorShroom/PlutoPoint-Installer)** *(Computer Repair Centre Installer)* <br>
   A GUI built in C# for installing various user-selected software and options for new Windows 10 & 11 installations.
 - **[VentPuck](https://github.com/ProfessorShroom/VentPuck)** <br>
- A small round touch-screen gauge for your car's air vent. It reads live data from the OBD2 port over Bluetooth LE and shows it on a 1.85" round display, running on an ESP32-S3.
+ A small round touch-screen gauge for your car's air vent. It reads live data from the OBD2 port over Bluetooth LE and shows it on a 1.75" round AMOLED display, running on an ESP32-S3.
 - **[Cardmarket Price Updater](https://github.com/ProfessorShroom/Cardmarket-Price-Updater)** <br>
   A C# based GUI that gets prices from Cardmarket based on spreadsheet contents for collection value purposes in either GBP (£) or EUR (€).
 - **[ProfessorShroom Scripts](https://github.com/ProfessorShroom/ProfessorShroom-Scripts)** <br>

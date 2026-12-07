@@ -80,7 +80,7 @@
   A GUI built in C# for installing various user-selected software and options for new Windows 10 & 11 installations.
 - **[VentPuck](https://github.com/ProfessorShroom/VentPuck)** <br>
  A small round touch-screen gauge for your car's air vent. It reads live data from the OBD2 port over Bluetooth LE and shows it on a 1.75" round AMOLED display, running on an ESP32-S3.
-- **[Cardmarket Price Updater](https://github.com/ProfessorShroom/Cardmarket-Price-Updater)** <br>
-  A C# based GUI that gets prices from Cardmarket based on spreadsheet contents for collection value purposes in either GBP (£) or EUR (€).
+- **[PlutoPrice Updater](https://github.com/ProfessorShroom/PlutoPriceUpdater)** <br>
+  A C# based GUI that gets prices from TCGPlayer & Cardmarket based on spreadsheet contents for collection value purposes in either GBP (£) or EUR (€).
 - **[ProfessorShroom Scripts](https://github.com/ProfessorShroom/ProfessorShroom-Scripts)** <br>
   Just a collection of useful scripts for Linux and Windows.
